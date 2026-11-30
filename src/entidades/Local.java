@@ -5,11 +5,20 @@ package entidades;
  * @author gabriel_piske
  */
 public class Local {
+    private int id;
     private String nome;
     private String endereco;
     private String nomeResponsavel;
     private String celularResponsavel;
     private String emailResponsavel;
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     public String getNome() {
         return nome;
@@ -50,6 +59,9 @@ public class Local {
     public void setEmailResponsavel(String emailResponsavel) {
         this.emailResponsavel = emailResponsavel;
     }
-    
-    
+
+    @Override
+    public String toString() {
+        return nome;
+    }
 }

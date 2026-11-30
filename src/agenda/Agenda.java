@@ -4,7 +4,7 @@
  */
 package agenda;
 
-import formularios.CadastroContato;
+import formularios.TelaPrincipal;
 
 /**
  *
@@ -16,7 +16,22 @@ public class Agenda {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        new CadastroContato().setVisible(true);
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (Exception ex) {
+            // Mantém o tema padrão caso o Nimbus não esteja disponível
+        }
+
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            @Override
+            public void run() {
+                new TelaPrincipal().setVisible(true);
+            }
+        });
     }
-    
 }

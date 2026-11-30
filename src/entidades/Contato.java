@@ -5,10 +5,10 @@
 package entidades;
 
 public class Contato {
-   private int id;
-   private String nome;
-   private String email;
-   private String celular;
+    private int id;
+    private String nome;
+    private String email;
+    private String celular;
 
     public int getId() {
         return id;
@@ -41,6 +41,9 @@ public class Contato {
     public void setCelular(String celular) {
         this.celular = celular;
     }
-   
-   
+
+    @Override
+    public String toString() {
+        return nome;
+    }
 }
